@@ -10,105 +10,141 @@
 <body>
     <!-- Navigation -->
     <nav class="navbar">
-        <div class="navbar-container">
-            <div class="navbar-logo">
-                <i class="fas fa-skull"></i> VENOM CHEATS
+        <div class="navbar-wrapper">
+            <div class="navbar-brand">
+                <i class="fas fa-skull"></i>
+                <span>VENOM</span>
             </div>
-            <div class="menu-icon" id="menuIcon">
+            <div class="menu-toggle" id="menuToggle">
                 <span></span>
                 <span></span>
                 <span></span>
             </div>
-            <ul class="nav-menu" id="navMenu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#products" class="nav-link">Products</a></li>
-                <li><a href="#phone-panels" class="nav-link">Phone Panels</a></li>
-                <li><a href="#pc-panels" class="nav-link">PC Panels</a></li>
-                <li><a href="#faq" class="nav-link">FAQ</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
     </nav>
 
     <!-- Hero Section -->
     <section id="home" class="hero">
-        <div class="particles" id="particles"></div>
         <div class="hero-content">
+            <div class="hero-badge">Premium Gaming Suite</div>
             <h1 class="hero-title">VENOM CHEATS</h1>
-            <p class="hero-subtitle">Premium Gaming Products</p>
-            <p class="hero-description">Explore our collection of premium gaming utilities and digital products.</p>
-            <div class="hero-buttons">
-                <button class="btn btn-primary" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">VIEW PRODUCTS</button>
-                <button class="btn btn-secondary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">CONTACT US</button>
+            <p class="hero-subtitle">Professional Gaming Tools & Utilities</p>
+            <p class="hero-description">Cutting-edge gaming solutions for mobile and PC platforms. Trusted by thousands of gamers worldwide.</p>
+            <div class="hero-cta">
+                <button class="btn btn-primary" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">
+                    Explore Products
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <button class="btn btn-secondary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+                    Get in Touch
+                </button>
             </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-card card-1"></div>
+            <div class="floating-card card-2"></div>
+            <div class="floating-card card-3"></div>
         </div>
     </section>
 
     <!-- Products Section -->
-    <section id="products" class="products-section">
-        <h2 class="section-title">OUR PRODUCTS</h2>
-        
-        <!-- Phone Panels -->
-        <div id="phone-panels" class="category-section">
-            <h3 class="category-title">PHONE PANELS</h3>
-            <div class="products-grid" id="phonePanelsGrid"></div>
-        </div>
+    <section id="products" class="products">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Our Products</h2>
+                <p>Premium gaming utilities for every platform</p>
+            </div>
 
-        <!-- PC Panels -->
-        <div id="pc-panels" class="category-section">
-            <h3 class="category-title">PC PANELS</h3>
-            <div class="products-grid" id="pcPanelsGrid"></div>
+            <!-- Phone Panels -->
+            <div class="products-category">
+                <h3 class="category-heading">Mobile Solutions</h3>
+                <div class="products-grid" id="phonePanelsGrid"></div>
+            </div>
+
+            <!-- PC Panels -->
+            <div class="products-category">
+                <h3 class="category-heading">PC Solutions</h3>
+                <div class="products-grid" id="pcPanelsGrid"></div>
+            </div>
         </div>
     </section>
 
     <!-- FAQ Section -->
-    <section id="faq" class="faq-section">
-        <h2 class="section-title">FREQUENTLY ASKED QUESTIONS</h2>
-        <div class="faq-container" id="faqContainer"></div>
+    <section id="faq" class="faq">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Everything you need to know</p>
+            </div>
+            <div class="faq-grid" id="faqContainer"></div>
+        </div>
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="contact-section">
-        <div class="contact-content">
-            <h2 class="section-title">READY TO GET STARTED?</h2>
-            <p class="contact-description">Have questions about our products? Contact our team for more information.</p>
-            <div class="contact-buttons">
-                <a href="" target="_blank" class="btn btn-primary" id="discordBtn">
-                    <i class="fab fa-discord"></i> Discord
-                </a>
-                <button class="btn btn-secondary" onclick="alert('Email: contact@venomcheats.com\n\nThis is a placeholder. Update in config.js')">Contact Us</button>
+    <section id="contact" class="contact">
+        <div class="section-container">
+            <div class="contact-wrapper">
+                <div class="contact-header">
+                    <h2>Get Started Today</h2>
+                    <p>Join thousands of satisfied users</p>
+                </div>
+                <div class="contact-actions">
+                    <a href="" class="btn btn-primary btn-large" id="discordBtn">
+                        <i class="fab fa-discord"></i> Join Discord
+                    </a>
+                    <button class="btn btn-outline btn-large" onclick="alert('Email: contact@venomcheats.com')">
+                        <i class="fas fa-envelope"></i> Email Us
+                    </button>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-section">
-                <h3>VENOM CHEATS</h3>
-                <p>Premium Gaming Products</p>
+        <div class="section-container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>VENOM CHEATS</h4>
+                    <p>Premium Gaming Solutions</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
             </div>
-            <div class="footer-section">
-                <h4>Links</h4>
-                <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#products">Products</a></li>
-                    <li><a href="#faq">FAQ</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                    <li><a href="#">Terms</a></li>
-                    <li><a href="#">Privacy</a></li>
-                </ul>
+            <div class="footer-bottom">
+                <p>&copy; 2024 VENOM CHEATS. All rights reserved.</p>
             </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2024 VENOM CHEATS. All rights reserved.</p>
         </div>
     </footer>
 
-    <!-- Product Details Modal -->
+    <!-- Product Modal -->
     <div id="productModal" class="modal">
+        <div class="modal-overlay" onclick="closeModal()"></div>
         <div class="modal-content">
-            <span class="close" onclick="closeModal()">&times;</span>
+            <button class="modal-close" onclick="closeModal()">
+                <i class="fas fa-times"></i>
+            </button>
             <div id="modalBody"></div>
         </div>
     </div>
