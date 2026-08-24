@@ -36,22 +36,14 @@ A modern, premium gaming-themed website built with HTML, CSS, and JavaScript.
 
 ### Installation
 
-1. Clone the repository:
-```bash
-git clone https://github.com/kingcheats1427/venom-cheats.git
-```
-
-2. Navigate to the project directory:
-```bash
-cd venom-cheats
-```
-
-3. Open `index.html` in your web browser or use a local server:
-```bash
-python -m http.server 8000
-# or
-npx http-server
-```
+1. Extract all files to a folder
+2. Open `index.html` in your web browser
+3. Or use a local server:
+   ```bash
+   python -m http.server 8000
+   # or
+   npx http-server
+   ```
 
 ## Customization
 
@@ -121,21 +113,6 @@ venom-cheats/
 - Edge (latest)
 - Mobile browsers
 
-## Performance
-
-- Lightweight and fast loading
-- Optimized animations
-- No external dependencies (except Font Awesome icons)
-- Responsive images and lazy loading ready
-
 ## License
 
-This project is proprietary. All rights reserved.
-
-## Contact
-
-For questions or support, please reach out through Discord or email.
-
----
-
-**VENOM CHEATS** - Premium Gaming Products
+All rights reserved © 2024 VENOM CHEATS
